@@ -1,0 +1,31 @@
+{
+  "name": "smart-logistics-platform",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:web": "npm run dev -w web",
+    "dev:api": "npm run dev -w api"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nkeerthireddy15/smart-logistics-platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nkeerthireddy15/smart-logistics-platform/issues"
+  },
+  "homepage": "https://github.com/nkeerthireddy15/smart-logistics-platform#readme",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
